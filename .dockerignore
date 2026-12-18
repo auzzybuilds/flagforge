@@ -1,0 +1,9 @@
+.git
+.github
+bin
+data
+data.json
+docs
+coverage.out
+*.test
+.DS_Store

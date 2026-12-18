@@ -1,0 +1,15 @@
+services:
+  flagforge:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      FLAGFORGE_ADDR: ":8080"
+      FLAGFORGE_DATA: "/data/flagforge.json"
+      FLAGFORGE_SECURE_COOKIES: "${FLAGFORGE_SECURE_COOKIES:-false}"
+    volumes:
+      - flagforge-data:/data
+    restart: unless-stopped
+
+volumes:
+  flagforge-data:
