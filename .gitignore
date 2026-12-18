@@ -1,0 +1,19 @@
+# Binaries and build output
+/bin/
+flagforge
+flagbench
+*.exe
+*.test
+*.out
+coverage.out
+
+# Local data
+/data/
+data.json
+*.tmp
+.flagforge-*.tmp
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
