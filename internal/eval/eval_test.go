@@ -4,7 +4,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/auzzybuilds/flagforge/internal/store"
+	"github.com/verkstaddev/flagforge/internal/store"
 )
 
 func flag(key string, enabled bool, rollout int, allow, deny []string) *store.Flag {

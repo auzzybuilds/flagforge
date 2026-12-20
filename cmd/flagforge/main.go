@@ -13,8 +13,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/auzzybuilds/flagforge/internal/server"
-	"github.com/auzzybuilds/flagforge/internal/store"
+	"github.com/verkstaddev/flagforge/internal/server"
+	"github.com/verkstaddev/flagforge/internal/store"
 )
 
 const version = "1.0.0"

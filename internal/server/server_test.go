@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/auzzybuilds/flagforge/internal/store"
+	"github.com/verkstaddev/flagforge/internal/store"
 )
 
 const (

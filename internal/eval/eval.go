@@ -4,7 +4,7 @@ package eval
 import (
 	"hash/fnv"
 
-	"github.com/auzzybuilds/flagforge/internal/store"
+	"github.com/verkstaddev/flagforge/internal/store"
 )
 
 // BucketCount is the size of the deterministic hash space (0..9999).

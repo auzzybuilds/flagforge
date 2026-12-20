@@ -21,9 +21,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/auzzybuilds/flagforge/internal/auth"
-	"github.com/auzzybuilds/flagforge/internal/store"
-	"github.com/auzzybuilds/flagforge/web"
+	"github.com/verkstaddev/flagforge/internal/auth"
+	"github.com/verkstaddev/flagforge/internal/store"
+	"github.com/verkstaddev/flagforge/web"
 )
 
 const (

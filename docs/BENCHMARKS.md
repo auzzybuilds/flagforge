@@ -23,7 +23,7 @@ Raw output:
 ```text
 goos: linux
 goarch: amd64
-pkg: github.com/auzzybuilds/flagforge/internal/eval
+pkg: github.com/verkstaddev/flagforge/internal/eval
 cpu: AMD Ryzen 7 3800X 8-Core Processor
 BenchmarkEvaluate-2           38683549              35.32 ns/op            0 B/op          0 allocs/op
 BenchmarkEvaluate-2           38154676              33.47 ns/op            0 B/op          0 allocs/op
@@ -35,7 +35,7 @@ BenchmarkBucket-2             51378200              25.28 ns/op            0 B/o
 BenchmarkBucket-2             45659184              26.09 ns/op            0 B/op          0 allocs/op
 BenchmarkBucket-2             52147251              29.02 ns/op            0 B/op          0 allocs/op
 PASS
-ok      github.com/auzzybuilds/flagforge/internal/eval   11.942s
+ok      github.com/verkstaddev/flagforge/internal/eval   11.942s
 ```
 
 Interpretation:

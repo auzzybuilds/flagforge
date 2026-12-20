@@ -1,6 +1,6 @@
 # FlagForge
 
-[![CI](https://github.com/auzzybuilds/flagforge/actions/workflows/ci.yml/badge.svg)](https://github.com/auzzybuilds/flagforge/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/flagforge/actions/workflows/ci.yml/badge.svg)](https://github.com/verkstaddev/flagforge/actions/workflows/ci.yml)
 ![Go](https://img.shields.io/badge/Go-1.23-00ADD8?logo=go&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 

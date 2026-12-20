@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/auzzybuilds/flagforge/internal/auth"
-	"github.com/auzzybuilds/flagforge/internal/eval"
-	"github.com/auzzybuilds/flagforge/internal/store"
+	"github.com/verkstaddev/flagforge/internal/auth"
+	"github.com/verkstaddev/flagforge/internal/eval"
+	"github.com/verkstaddev/flagforge/internal/store"
 )
 
 // --- auth handlers ---
